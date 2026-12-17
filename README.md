@@ -5,11 +5,6 @@
 <br>
 
 ![Nextflow](https://img.shields.io/badge/Nextflow-DSL2-0DC09D?style=flat-square&logo=nextflow&logoColor=white)
-![Docker](https://img.shields.io/badge/containers-6%20pinned-2496ED?style=flat-square&logo=docker&logoColor=white)
-![BWA](https://img.shields.io/badge/BWA-0.7.19-2C5F8D?style=flat-square)
-![bcftools](https://img.shields.io/badge/bcftools-1.21-2C5F8D?style=flat-square)
-![Test data](https://img.shields.io/badge/test%20set-25%20planted%20variants-7FC4DC?style=flat-square)
-![Status](https://img.shields.io/badge/test%20run-25%2F25%20found%2C%200%20false%20calls-6FD9A0?style=flat-square)
 ![AI assisted](https://img.shields.io/badge/built%20with-Claude%20Code-D8B366?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-7FC4DC?style=flat-square)
 
@@ -286,7 +281,7 @@ These defaults are tuned for the 5.9 GB laptop this was written on: 2 CPUs and 2
 <div align="center">
 <sub>
 
-Part of a bioinformatics portfolio → [roadmap](https://github.com/mhommii/bioinformatics-roadmap) · [crispr-guide-design](https://github.com/mhommii/crispr-guide-design) · [cancer-crispr-targets](https://github.com/mhommii/cancer-crispr-targets)
+Part of a bioinformatics portfolio → [roadmap](https://github.com/mhommii/bioinformatics-roadmap) · [FermentIQ](https://github.com/mhommii/fermentiq)
 
 </sub>
 </div>
